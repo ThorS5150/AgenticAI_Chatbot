@@ -1,19 +1,13 @@
----
-title: Therapist Logical Chat
-emoji: 🤖
-colorFrom: blue
-colorTo: green
-sdk: docker
-app_port: 7860
-pinned: false
----
-
-# Therapist / Logical Chat
+# Therapeutical / Logical Chat
 
 A chatbot that classifies each user message as either **emotional** or **logical** and routes it to a matching agent:
 
 - **Therapist agent:** responds with empathy and focuses on feelings.
 - **Logical agent:** responds with direct, fact-based answers.
+
+**Demo:**
+
+![Demo](images/DemoAIAgent.mp4)
 
 ## Tech stack
 
@@ -88,4 +82,3 @@ curl -X POST http://localhost:8000/chat \
 ## Notes
 
 - Conversation history is kept per browser session and sent with each request. The server is stateless.
-- Do not commit your `.env` file. It is excluded from the Docker image.

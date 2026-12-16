@@ -7,7 +7,8 @@ API_URL = os.getenv("API_URL", "http://localhost:8000")
 
 # configure standard page
 st.set_page_config(page_title="Therapist vs. Logical Chat", layout="centered")
-st.title("Chatbot: Therapeut or logical communication")
+st.title("Chatbot: therapeutical or logical communication")
+st.sidebar.image("./images/DDI.png")
 
 # Initialize history 
 if "history" not in st.session_state:

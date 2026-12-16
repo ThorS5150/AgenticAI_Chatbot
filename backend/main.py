@@ -3,7 +3,7 @@ from pydantic import BaseModel
 
 from backend.graph import graph
 
-app = FastAPI(title="Therapist/Logical Chatbot API")
+app = FastAPI(title="Therapeutical/Logicalal Chatbot API")
 
 
 class ChatIn(BaseModel):

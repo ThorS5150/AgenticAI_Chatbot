@@ -1,3 +1,6 @@
 .venv/
 .venv312/
 .env
+piper/
+voices/
+.venv311/
