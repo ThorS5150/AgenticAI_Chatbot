@@ -7,7 +7,7 @@ A chatbot that classifies each user message as either **emotional** or **logical
 
 **Demo:**
 
-![Demo](images/DemoAIAgent.mp4)
+![Demo](images/chatbot_demo.gif)
 
 ## Tech stack
 
